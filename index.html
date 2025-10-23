@@ -1,0 +1,23 @@
+<!DOCTYPE html> <html lang="en"> 
+    <head> <meta charset="UTF-8" /> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+        <title>Static Layout</title> 
+        <style> 
+        body { font-family: Arial, sans-serif; margin: 0; } 
+        header, 
+        footer { background: #333; color: white; 
+        text-align: center; padding: 1rem 0; } 
+        .container { display: flex; flex-wrap: wrap; margin: 1rem; } 
+        .sidebar { flex: 1 1 25%; background: #eee; padding: 1rem; } 
+        .content { flex: 1 1 70%; padding: 1rem; background: #fafafa; }
+         @media (max-width: 768px) { .sidebar, .content { flex: 1 1 100%; } } </style> 
+         </head> 
+         <body> 
+            <header><h1>My Website</h1></header>
+             <div class="container"> <div class="sidebar">
+                <p>Sidebar content</p></div> 
+                <div class="content"><p>Main content area using Flexbox and responsive layout.</p></div> 
+            </div> 
+            <footer><p>&copy; 2025 Frontend Project</p></footer> 
+        </body> 
+        </html> 
